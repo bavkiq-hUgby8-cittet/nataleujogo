@@ -19,7 +19,7 @@
       --capas: url('https://d2ol7oe51mr4n9.cloudfront.net/user_2waZwNCA8HrRlTOjeKdwXTdmW7Q/3ba2f86c-8c2e-4976-8fc7-d36eb220087e.webp');
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; background: #12062a; }
     body {
       min-height: 100vh;
       font-family: 'Nunito', system-ui, sans-serif;
@@ -118,6 +118,13 @@
     footer a { color: var(--ciano); }
     footer .icones { font-size: 1.6rem; letter-spacing: .4rem; margin-bottom: .5rem; }
 
+    @media (max-width: 700px) {
+      body { background-attachment: scroll; }
+      .hero { flex-direction: column; align-items: stretch; min-height: 0; }
+      .hero img { position: static; display: block; aspect-ratio: 21 / 10; height: auto; }
+      .hero::after { display: none; }
+      .hero-text { padding: 1rem 1.1rem 1.2rem; }
+    }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
 </head>
